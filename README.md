@@ -23,3 +23,7 @@ Based on Volca Sample Synth by Mauricio Maisterrena (2015), with its note-to-pit
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/jam-map/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
